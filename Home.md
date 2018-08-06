@@ -1,1 +1,1 @@
-Welcome to the MyPersonalApp wiki!
+Welcome to the Kishore Rajapudi's wiki!
