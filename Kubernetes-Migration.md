@@ -4,7 +4,7 @@ Welcome to Kubernetes Migration!
 
 docker build -f Dockerfile -t tmp/dockerapp .
 
-## 2. create docker default registry
+## 2. create docker local registry
 
 docker run -d -p 5000:5000 --restart=always --name registry registry:2
 
