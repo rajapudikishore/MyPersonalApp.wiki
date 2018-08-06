@@ -1,6 +1,6 @@
 Welcome to Kubernetes Migration!
 
-## 1. Docker Build
+### 1. Docker Build
 
 docker build -f Dockerfile -t tmp/dockerapp .
 
